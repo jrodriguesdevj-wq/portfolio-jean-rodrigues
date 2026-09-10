@@ -1,0 +1,350 @@
+/* =========================================================
+   TEMA GLOBAL — PORTFÓLIO JEAN RODRIGUES
+========================================================= */
+
+:root {
+  --bg-main: #050609;
+  --bg-secondary: #080b12;
+
+  --blue: #3b82f6;
+  --cyan: #22d3ee;
+  --violet: #8b5cf6;
+
+  --text-main: #f8fafc;
+  --text-muted: #64748b;
+}
+
+
+/* =========================================================
+   BODY
+========================================================= */
+
+html {
+  background: var(--bg-main);
+}
+
+body {
+  position: relative;
+
+  margin: 0;
+
+  background:
+    radial-gradient(
+      circle at 12% 10%,
+      rgba(59, 130, 246, 0.13),
+      transparent 28%
+    ),
+
+    radial-gradient(
+      circle at 88% 25%,
+      rgba(139, 92, 246, 0.08),
+      transparent 24%
+    ),
+
+    radial-gradient(
+      circle at 55% 70%,
+      rgba(34, 211, 238, 0.055),
+      transparent 30%
+    ),
+
+    linear-gradient(
+      180deg,
+      #050609 0%,
+      #070a10 45%,
+      #050609 100%
+    );
+
+  color: var(--text-main);
+}
+
+
+/* =========================================================
+   FUNDO FIXO
+========================================================= */
+
+body::before {
+  content: "";
+
+  position: fixed;
+
+  inset: 0;
+
+  z-index: -3;
+
+  pointer-events: none;
+
+  background:
+    radial-gradient(
+      circle at 15% 20%,
+      rgba(59, 130, 246, 0.08),
+      transparent 30%
+    ),
+
+    radial-gradient(
+      circle at 85% 70%,
+      rgba(34, 211, 238, 0.045),
+      transparent 28%
+    ),
+
+    radial-gradient(
+      circle at 70% 15%,
+      rgba(139, 92, 246, 0.05),
+      transparent 24%
+    );
+}
+
+
+/* =========================================================
+   GRID GLOBAL BEM SUTIL
+========================================================= */
+
+body::after {
+  content: "";
+
+  position: fixed;
+
+  inset: 0;
+
+  z-index: -2;
+
+  pointer-events: none;
+
+  opacity: 0.22;
+
+  background-image:
+    linear-gradient(
+      rgba(148, 163, 184, 0.025) 1px,
+      transparent 1px
+    ),
+
+    linear-gradient(
+      90deg,
+      rgba(148, 163, 184, 0.025) 1px,
+      transparent 1px
+    );
+
+  background-size: 80px 80px;
+
+  mask-image:
+    linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.8),
+      rgba(0, 0, 0, 0.25)
+    );
+}
+
+
+/* =========================================================
+   PORTFÓLIO
+========================================================= */
+
+.portfolio {
+  position: relative;
+
+  min-height: 100vh;
+
+  background: transparent;
+}
+
+
+/* =========================================================
+   REMOVE O FUNDO AZUL CHAPADO DAS SEÇÕES
+========================================================= */
+
+.hero,
+.about-section,
+.projects-section,
+.experience-section,
+.education-section,
+.skills-section,
+.contact-section {
+  background: transparent !important;
+}
+
+
+/* =========================================================
+   TRANSIÇÃO ENTRE SEÇÕES
+========================================================= */
+
+.about-section,
+.projects-section,
+.experience-section,
+.education-section,
+.skills-section,
+.contact-section {
+  position: relative;
+}
+
+.about-section::after,
+.projects-section::after,
+.experience-section::after,
+.education-section::after,
+.skills-section::after {
+  content: "";
+
+  position: absolute;
+
+  left: 8%;
+  right: 8%;
+  bottom: 0;
+
+  height: 1px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(59, 130, 246, 0.12),
+      rgba(34, 211, 238, 0.15),
+      transparent
+    );
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   HERO MAIS DESTACADO
+========================================================= */
+
+.hero {
+  position: relative;
+
+  isolation: isolate;
+}
+
+.hero::before {
+  content: "";
+
+  position: absolute;
+
+  width: 760px;
+  height: 760px;
+
+  left: -380px;
+  top: -300px;
+
+  z-index: -1;
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(59, 130, 246, 0.13),
+      rgba(59, 130, 246, 0.035) 45%,
+      transparent 72%
+    );
+
+  filter: blur(25px);
+
+  pointer-events: none;
+}
+
+.hero::after {
+  content: "";
+
+  position: absolute;
+
+  width: 650px;
+  height: 650px;
+
+  right: -330px;
+  top: 60px;
+
+  z-index: -1;
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(34, 211, 238, 0.08),
+      rgba(139, 92, 246, 0.025) 45%,
+      transparent 72%
+    );
+
+  filter: blur(20px);
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   CARDS MAIS INTEGRADOS AO NOVO FUNDO
+========================================================= */
+
+.experience-card,
+.education-card,
+.skills-category,
+.contact-main-card,
+.contact-card {
+  background:
+    linear-gradient(
+      145deg,
+      rgba(13, 17, 25, 0.82),
+      rgba(6, 8, 13, 0.72)
+    ) !important;
+
+  border-color:
+    rgba(148, 163, 184, 0.085) !important;
+
+  backdrop-filter: blur(18px);
+
+  -webkit-backdrop-filter: blur(18px);
+}
+
+
+/* =========================================================
+   SOMBRA DOS CARDS
+========================================================= */
+
+.experience-card,
+.education-card,
+.skills-category,
+.contact-main-card {
+  box-shadow:
+    0 30px 80px rgba(0, 0, 0, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.015);
+}
+
+
+/* =========================================================
+   HOVER SUTIL
+========================================================= */
+
+.experience-card:hover,
+.skills-category:hover,
+.contact-card:hover {
+  border-color:
+    rgba(34, 211, 238, 0.16) !important;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+  body::after {
+    background-size: 55px 55px;
+
+    opacity: 0.15;
+  }
+
+  .hero::before {
+    width: 500px;
+    height: 500px;
+
+    left: -320px;
+    top: -150px;
+  }
+
+  .hero::after {
+    width: 420px;
+    height: 420px;
+
+    right: -300px;
+    top: 250px;
+  }
+}

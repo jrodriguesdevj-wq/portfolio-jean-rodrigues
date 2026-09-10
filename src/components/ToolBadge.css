@@ -1,0 +1,234 @@
+/* =====================================================
+   TOOL BADGE
+===================================================== */
+
+.tool-chip {
+  position: relative;
+
+  height: 38px;
+
+  display: inline-flex;
+  align-items: center;
+
+  gap: 8px;
+
+  padding: 0 13px;
+
+  border-radius: 9px;
+
+  border:
+    1px solid
+    rgba(148, 163, 184, 0.13);
+
+  background:
+    rgba(8, 13, 24, 0.72);
+
+  overflow: hidden;
+
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    background 0.25s ease;
+}
+
+.tool-chip:hover {
+  transform: translateY(-2px);
+
+  border-color:
+    rgba(34, 211, 238, 0.32);
+
+  background:
+    rgba(12, 20, 35, 0.92);
+}
+
+
+/* =====================================================
+   ICON
+===================================================== */
+
+.tool-chip-icon {
+  width: 18px;
+  height: 18px;
+
+  flex: 0 0 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #22d3ee;
+
+  font-size: 16px;
+}
+
+.tool-chip-icon > svg {
+  width: 18px !important;
+  height: 18px !important;
+
+  display: block;
+
+  flex-shrink: 0;
+}
+
+
+/* =====================================================
+   TEXTO
+===================================================== */
+
+.tool-chip-label {
+  margin: 0 !important;
+  padding: 0 !important;
+
+  display: inline !important;
+
+  width: auto !important;
+  height: auto !important;
+
+  border: none !important;
+  border-radius: 0 !important;
+
+  background: transparent !important;
+
+  color: #94a3b8 !important;
+
+  box-shadow: none !important;
+
+  font-family:
+    "Space Grotesk",
+    sans-serif;
+
+  font-size: 10px !important;
+
+  font-weight: 600;
+
+  line-height: 1 !important;
+
+  white-space: nowrap;
+}
+
+.tool-chip:hover .tool-chip-label {
+  color: #f8fafc !important;
+}
+
+
+/* =====================================================
+   SVG BASE
+===================================================== */
+
+.brand-svg {
+  overflow: visible;
+}
+
+
+/* =====================================================
+   POWER BI
+===================================================== */
+
+.tool-power-bi .brand-svg {
+  fill: #f2c811;
+
+  filter:
+    drop-shadow(
+      0 0 4px
+      rgba(242, 200, 17, 0.18)
+    );
+}
+
+
+/* =====================================================
+   EXCEL
+===================================================== */
+
+.tool-excel .brand-svg {
+  color: #ffffff;
+}
+
+.tool-excel .brand-svg rect {
+  fill: #217346;
+}
+
+.tool-excel .brand-svg path {
+  stroke: #ffffff;
+}
+
+
+/* =====================================================
+   PYTHON
+===================================================== */
+
+.python-top {
+  fill: #3776ab;
+}
+
+.python-bottom {
+  fill: #ffd343;
+}
+
+
+/* =====================================================
+   SQL
+===================================================== */
+
+.tool-sql .tool-chip-icon {
+  color: #22d3ee;
+}
+
+
+/* =====================================================
+   POWER QUERY
+===================================================== */
+
+.tool-power-query .tool-chip-icon {
+  color: #22d3ee;
+}
+
+
+/* =====================================================
+   DAX
+===================================================== */
+
+.tool-dax .tool-chip-icon {
+  color: #f2c811;
+}
+
+
+/* =====================================================
+   EXPERIENCE
+===================================================== */
+
+.experience-technologies
+.tool-chip {
+  background:
+    rgba(5, 8, 18, 0.5);
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 600px) {
+  .tool-chip {
+    height: 35px;
+
+    padding: 0 10px;
+
+    gap: 7px;
+  }
+
+  .tool-chip-icon {
+    width: 17px;
+    height: 17px;
+
+    flex-basis: 17px;
+  }
+
+  .tool-chip-icon > svg {
+    width: 17px !important;
+    height: 17px !important;
+  }
+
+  .tool-chip-label {
+    font-size: 9px !important;
+  }
+}
