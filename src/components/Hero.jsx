@@ -16,7 +16,7 @@ import {
   FiRefreshCw,
 } from "react-icons/fi";
 
-import jeanImage from "../assets/jean.png";
+import jeanImage from "../assets/Jean.png";
 
 import ToolBadge from "./ToolBadge";
 
