@@ -12,19 +12,19 @@
   background:
     radial-gradient(
       circle at 10% 25%,
-      rgba(59, 130, 246, 0.055),
+      rgba(37, 99, 235, 0.044),
       transparent 32%
     ),
     radial-gradient(
       circle at 90% 70%,
-      rgba(34, 211, 238, 0.045),
+      rgba(8, 145, 178, 0.045),
       transparent 30%
     ),
-    #050816;
+    #f6f8fb;
 
   border-top:
     1px solid
-    rgba(148, 163, 184, 0.06);
+    rgba(100, 116, 139, 0.132);
 }
 
 
@@ -39,12 +39,12 @@
 
   background-image:
     linear-gradient(
-      rgba(148, 163, 184, 0.016) 1px,
+      rgba(100, 116, 139, 0.035) 1px,
       transparent 1px
     ),
     linear-gradient(
       90deg,
-      rgba(148, 163, 184, 0.016) 1px,
+      rgba(100, 116, 139, 0.035) 1px,
       transparent 1px
     );
 
@@ -76,7 +76,7 @@
   top: 15%;
 
   background:
-    rgba(59, 130, 246, 0.07);
+    rgba(37, 99, 235, 0.056);
 }
 
 .skills-glow-right {
@@ -87,7 +87,7 @@
   bottom: 5%;
 
   background:
-    rgba(34, 211, 238, 0.055);
+    rgba(8, 145, 178, 0.055);
 }
 
 
@@ -134,7 +134,7 @@
 .skills-title-row h2 {
   margin-bottom: 20px;
 
-  color: #f8fafc;
+  color: #0f172a;
 
   font-family:
     "Space Grotesk",
@@ -181,18 +181,18 @@
 
   border:
     1px solid
-    rgba(34, 211, 238, 0.12);
+    rgba(8, 145, 178, 0.12);
 
   background:
-    rgba(34, 211, 238, 0.05);
+    rgba(8, 145, 178, 0.05);
 
-  color: #22d3ee;
+  color: #0891b2;
 
   font-size: 23px;
 
   box-shadow:
     0 15px 40px
-    rgba(0, 0, 0, 0.25);
+    rgba(15, 23, 42, 0.075);
 }
 
 
@@ -227,18 +227,18 @@
 
   border:
     1px solid
-    rgba(148, 163, 184, 0.09);
+    rgba(100, 116, 139, 0.198);
 
   background:
     linear-gradient(
       135deg,
-      rgba(15, 23, 42, 0.55),
-      rgba(5, 8, 22, 0.68)
+      rgba(255, 255, 255, 1),
+      rgba(255, 255, 255, 1)
     );
 
   box-shadow:
     0 25px 70px
-    rgba(0, 0, 0, 0.13);
+    rgba(15, 23, 42, 0.039);
 
   transition:
     border-color 0.3s ease,
@@ -259,7 +259,7 @@
   border-radius: 50%;
 
   background:
-    rgba(34, 211, 238, 0.05);
+    rgba(8, 145, 178, 0.05);
 
   filter: blur(70px);
 
@@ -268,7 +268,7 @@
 
 .skills-category:hover {
   border-color:
-    rgba(34, 211, 238, 0.18);
+    rgba(8, 145, 178, 0.18);
 }
 
 
@@ -298,19 +298,19 @@
 
   border-bottom:
     1px solid
-    rgba(148, 163, 184, 0.07);
+    rgba(100, 116, 139, 0.154);
 }
 
 .skills-category-number {
   padding-top: 7px;
 
-  color: #334155;
+  color: #94a3b8;
 
   font-family:
     "Space Grotesk",
     sans-serif;
 
-  font-size: 8px;
+  font-size: 12px;
 }
 
 .skills-category-icon {
@@ -326,12 +326,12 @@
 
   border:
     1px solid
-    rgba(34, 211, 238, 0.11);
+    rgba(8, 145, 178, 0.11);
 
   background:
-    rgba(34, 211, 238, 0.055);
+    rgba(8, 145, 178, 0.055);
 
-  color: #22d3ee;
+  color: #0891b2;
 
   font-size: 18px;
 }
@@ -339,7 +339,7 @@
 .skills-category-title h3 {
   margin-bottom: 6px;
 
-  color: #f8fafc;
+  color: #0f172a;
 
   font-family:
     "Space Grotesk",
@@ -353,9 +353,9 @@
 .skills-category-title p {
   max-width: 480px;
 
-  color: #475569;
+  color: #64748b;
 
-  font-size: 9px;
+  font-size: 13px;
 
   line-height: 1.6;
 }
@@ -401,10 +401,10 @@
 
   border:
     1px solid
-    rgba(148, 163, 184, 0.075);
+    rgba(100, 116, 139, 0.165);
 
   background:
-    rgba(5, 8, 22, 0.34);
+    rgba(255, 255, 255, 1);
 
   transition:
     border-color 0.3s ease,
@@ -414,10 +414,10 @@
 
 .skills-tool:hover {
   border-color:
-    rgba(34, 211, 238, 0.2);
+    rgba(8, 145, 178, 0.2);
 
   background:
-    rgba(15, 23, 42, 0.56);
+    rgba(255, 255, 255, 1);
 }
 
 
@@ -447,18 +447,18 @@
 
   border:
     1px solid
-    rgba(34, 211, 238, 0.1);
+    rgba(8, 145, 178, 0.1);
 
   background:
-    rgba(34, 211, 238, 0.06);
+    rgba(8, 145, 178, 0.06);
 
-  color: #22d3ee;
+  color: #0891b2;
 
   font-family:
     "Space Grotesk",
     sans-serif;
 
-  font-size: 7px;
+  font-size: 11px;
 
   font-weight: 700;
 
@@ -466,7 +466,7 @@
 }
 
 .skills-tool-icon {
-  color: #334155;
+  color: #94a3b8;
 
   font-size: 14px;
 
@@ -477,7 +477,7 @@
 
 .skills-tool:hover
 .skills-tool-icon {
-  color: #22d3ee;
+  color: #0891b2;
 
   transform: rotate(-5deg);
 }
@@ -498,7 +498,7 @@
 }
 
 .skills-tool-info strong {
-  color: #cbd5e1;
+  color: #334155;
 
   font-family:
     "Space Grotesk",
@@ -510,9 +510,9 @@
 }
 
 .skills-tool-info span {
-  color: #475569;
+  color: #64748b;
 
-  font-size: 7px;
+  font-size: 11px;
 }
 
 
@@ -531,7 +531,7 @@
   border-radius: 999px;
 
   background:
-    rgba(148, 163, 184, 0.06);
+    rgba(100, 116, 139, 0.132);
 }
 
 .skills-tool-bottom span {
@@ -545,8 +545,8 @@
   background:
     linear-gradient(
       90deg,
-      #3b82f6,
-      #22d3ee
+      #2563eb,
+      #0891b2
     );
 
   opacity: 0.65;
@@ -587,10 +587,10 @@
 
   border:
     1px solid
-    rgba(148, 163, 184, 0.08);
+    rgba(100, 116, 139, 0.176);
 
   background:
-    rgba(15, 23, 42, 0.3);
+    rgba(255, 255, 255, 1);
 }
 
 .skills-footer-icon {
@@ -605,9 +605,9 @@
   border-radius: 9px;
 
   background:
-    rgba(34, 211, 238, 0.055);
+    rgba(8, 145, 178, 0.055);
 
-  color: #22d3ee;
+  color: #0891b2;
 
   font-size: 15px;
 }
@@ -621,9 +621,9 @@
 }
 
 .skills-footer span {
-  color: #334155;
+  color: #94a3b8;
 
-  font-size: 6px;
+  font-size: 11px;
 
   font-weight: 700;
 
@@ -633,7 +633,7 @@
 .skills-footer p {
   color: #64748b;
 
-  font-size: 9px;
+  font-size: 13px;
 }
 
 

@@ -9,6 +9,7 @@ function Navbar() {
     { name: "Sobre", href: "#about" },
     { name: "Projetos", href: "#projects" },
     { name: "Experiência", href: "#experience" },
+    { name: "Formação", href: "#education" },
     { name: "Tecnologias", href: "#skills" },
     { name: "Contato", href: "#contact" },
   ];

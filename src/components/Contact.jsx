@@ -105,10 +105,9 @@ function Contact() {
               </h2>
 
               <p>
-                Estou aberto a novas oportunidades,
-                projetos e conexões profissionais nas
-                áreas de Dados, Business Intelligence
-                e Tecnologia.
+                Aberto a conexões profissionais, troca
+                de conhecimento e conversas sobre Dados,
+                Business Intelligence e Controle Interno.
               </p>
             </div>
 
@@ -139,12 +138,6 @@ function Contact() {
           <div className="contact-main-glow"></div>
 
           <div className="contact-main-content">
-            <div className="contact-status">
-              <span></span>
-
-              DISPONÍVEL PARA OPORTUNIDADES
-            </div>
-
             <h3>
               Dados contam histórias.
               <br />
@@ -155,9 +148,9 @@ function Contact() {
             </h3>
 
             <p>
-              Se você procura alguém com visão analítica,
-              conhecimento técnico e interesse em transformar
-              informação em solução, podemos conversar.
+              Visão analítica, conhecimento técnico e foco em
+              transformar informação em solução. Fique à
+              vontade para entrar em contato.
             </p>
 
             <div className="contact-main-actions">

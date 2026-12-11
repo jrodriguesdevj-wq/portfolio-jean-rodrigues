@@ -3,9 +3,9 @@
 :root {
   font-family: "Inter", sans-serif;
 
-  color: #f8fafc;
+  color: #0f172a;
 
-  background: #050816;
+  background: #f6f8fb;
 
   font-synthesis: none;
 
@@ -33,7 +33,7 @@ body {
   min-width: 320px;
   min-height: 100vh;
 
-  background: #050816;
+  background: #f6f8fb;
 
   overflow-x: hidden;
 }
@@ -52,9 +52,9 @@ button {
 }
 
 ::selection {
-  background: #22d3ee;
+  background: #0891b2;
 
-  color: #050816;
+  color: #f6f8fb;
 }
 
 ::-webkit-scrollbar {
@@ -62,15 +62,15 @@ button {
 }
 
 ::-webkit-scrollbar-track {
-  background: #050816;
+  background: #f6f8fb;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #1e293b;
+  background: #cbd5e1;
 
   border-radius: 20px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #334155;
+  background: #94a3b8;
 }

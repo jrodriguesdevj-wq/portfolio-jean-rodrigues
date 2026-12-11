@@ -18,10 +18,10 @@
 
   border:
     1px solid
-    rgba(148, 163, 184, 0.13);
+    rgba(100, 116, 139, 0.286);
 
   background:
-    rgba(8, 13, 24, 0.72);
+    rgba(255, 255, 255, 1);
 
   overflow: hidden;
 
@@ -35,10 +35,10 @@
   transform: translateY(-2px);
 
   border-color:
-    rgba(34, 211, 238, 0.32);
+    rgba(8, 145, 178, 0.32);
 
   background:
-    rgba(12, 20, 35, 0.92);
+    rgba(255, 255, 255, 1);
 }
 
 
@@ -56,7 +56,7 @@
   align-items: center;
   justify-content: center;
 
-  color: #22d3ee;
+  color: #0891b2;
 
   font-size: 16px;
 }
@@ -89,7 +89,7 @@
 
   background: transparent !important;
 
-  color: #94a3b8 !important;
+  color: #475569 !important;
 
   box-shadow: none !important;
 
@@ -97,7 +97,7 @@
     "Space Grotesk",
     sans-serif;
 
-  font-size: 10px !important;
+  font-size: 12px !important;
 
   font-weight: 600;
 
@@ -107,7 +107,7 @@
 }
 
 .tool-chip:hover .tool-chip-label {
-  color: #f8fafc !important;
+  color: #0f172a !important;
 }
 
 
@@ -170,7 +170,7 @@
 ===================================================== */
 
 .tool-sql .tool-chip-icon {
-  color: #22d3ee;
+  color: #0891b2;
 }
 
 
@@ -179,7 +179,7 @@
 ===================================================== */
 
 .tool-power-query .tool-chip-icon {
-  color: #22d3ee;
+  color: #0891b2;
 }
 
 
@@ -199,7 +199,7 @@
 .experience-technologies
 .tool-chip {
   background:
-    rgba(5, 8, 18, 0.5);
+    rgba(255, 255, 255, 1);
 }
 
 
@@ -229,6 +229,6 @@
   }
 
   .tool-chip-label {
-    font-size: 9px !important;
+    font-size: 11px !important;
   }
 }

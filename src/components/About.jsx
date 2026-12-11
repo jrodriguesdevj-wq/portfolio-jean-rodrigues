@@ -90,9 +90,11 @@ function About() {
 
             <div className="about-text">
               <p>
-                Sou Jean Rodrigues, Analista de Dados com foco em transformar
-                informações brutas em análises claras, indicadores e soluções
-                que apoiem decisões de negócio.
+                Sou Jean Rodrigues, Analista de Controle Interno na Lattine
+                Group, com experiência em Análise de Dados e BI na Onet e na
+                Enel. Meu foco é transformar informações
+                brutas em análises claras, indicadores e controles que apoiem
+                decisões de negócio com mais segurança.
               </p>
 
               <p>
@@ -113,7 +115,8 @@ function About() {
               <span>Indicadores</span>
               <span>Dashboards</span>
               <span>Automação</span>
-              <span>Dados</span>
+              <span>Controle Interno</span>
+              <span>Riscos & Compliance</span>
             </div>
 
             <a href="#projects" className="about-link">

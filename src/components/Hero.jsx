@@ -105,25 +105,8 @@ function Hero() {
             duration: 0.8,
           }}
         >
-          <motion.div
-            className="availability"
-            initial={{
-              opacity: 0,
-            }}
-            animate={{
-              opacity: 1,
-            }}
-            transition={{
-              delay: 0.3,
-            }}
-          >
-            <span className="availability-dot"></span>
-
-            Disponível para novas oportunidades
-          </motion.div>
-
           <p className="hero-role">
-            ANALISTA DE DADOS & BI
+            DADOS · BI · CONTROLE INTERNO
           </p>
 
           <h1>
@@ -133,13 +116,14 @@ function Hero() {
           </h1>
 
           <p className="hero-description">
-            Desenvolvo análises,
-            dashboards e soluções
-            orientadas por dados para
-            transformar informações
-            complexas em insights claros,
-            estratégicos e aplicáveis ao
-            negócio.
+            Analista de Controle Interno
+            na Lattine Group, com base em
+            Análise de Dados e Business
+            Intelligence. Uno dados e visão
+            de processos para transformar
+            informações complexas em
+            decisões mais seguras e
+            estratégicas.
           </p>
 
           <div className="technology-list">
@@ -164,10 +148,19 @@ function Hero() {
             </a>
 
             <a
-              href="#about"
+              href="#experience"
               className="secondary-button"
             >
-              Conheça meu trabalho
+              Ver experiência
+            </a>
+
+            <a
+              href="/curriculo-jean-rodrigues.pdf"
+              className="secondary-button"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Baixar currículo
             </a>
           </div>
         </motion.div>
@@ -296,10 +289,10 @@ function Hero() {
             <span className="mini-card-dot"></span>
 
             <div>
-              <small>FOCO</small>
+              <small>ATUALMENTE</small>
 
               <strong>
-                Data Analytics
+                Lattine Group
               </strong>
             </div>
           </motion.div>

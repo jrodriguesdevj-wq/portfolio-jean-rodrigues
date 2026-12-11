@@ -3,14 +3,14 @@
 ========================================================= */
 
 :root {
-  --bg-main: #050609;
-  --bg-secondary: #080b12;
+  --bg-main: #f6f8fb;
+  --bg-secondary: #f1f5f9;
 
-  --blue: #3b82f6;
-  --cyan: #22d3ee;
+  --blue: #2563eb;
+  --cyan: #0891b2;
   --violet: #8b5cf6;
 
-  --text-main: #f8fafc;
+  --text-main: #0f172a;
   --text-muted: #64748b;
 }
 
@@ -31,7 +31,7 @@ body {
   background:
     radial-gradient(
       circle at 12% 10%,
-      rgba(59, 130, 246, 0.13),
+      rgba(37, 99, 235, 0.104),
       transparent 28%
     ),
 
@@ -43,15 +43,15 @@ body {
 
     radial-gradient(
       circle at 55% 70%,
-      rgba(34, 211, 238, 0.055),
+      rgba(8, 145, 178, 0.055),
       transparent 30%
     ),
 
     linear-gradient(
       180deg,
-      #050609 0%,
-      #070a10 45%,
-      #050609 100%
+      #f6f8fb 0%,
+      #f1f5f9 45%,
+      #f6f8fb 100%
     );
 
   color: var(--text-main);
@@ -76,13 +76,13 @@ body::before {
   background:
     radial-gradient(
       circle at 15% 20%,
-      rgba(59, 130, 246, 0.08),
+      rgba(37, 99, 235, 0.064),
       transparent 30%
     ),
 
     radial-gradient(
       circle at 85% 70%,
-      rgba(34, 211, 238, 0.045),
+      rgba(8, 145, 178, 0.045),
       transparent 28%
     ),
 
@@ -113,13 +113,13 @@ body::after {
 
   background-image:
     linear-gradient(
-      rgba(148, 163, 184, 0.025) 1px,
+      rgba(100, 116, 139, 0.055) 1px,
       transparent 1px
     ),
 
     linear-gradient(
       90deg,
-      rgba(148, 163, 184, 0.025) 1px,
+      rgba(100, 116, 139, 0.055) 1px,
       transparent 1px
     );
 
@@ -128,8 +128,8 @@ body::after {
   mask-image:
     linear-gradient(
       to bottom,
-      rgba(0, 0, 0, 0.8),
-      rgba(0, 0, 0, 0.25)
+      rgba(15, 23, 42, 0.24),
+      rgba(15, 23, 42, 0.075)
     );
 }
 
@@ -194,8 +194,8 @@ body::after {
     linear-gradient(
       90deg,
       transparent,
-      rgba(59, 130, 246, 0.12),
-      rgba(34, 211, 238, 0.15),
+      rgba(37, 99, 235, 0.096),
+      rgba(8, 145, 178, 0.15),
       transparent
     );
 
@@ -231,8 +231,8 @@ body::after {
   background:
     radial-gradient(
       circle,
-      rgba(59, 130, 246, 0.13),
-      rgba(59, 130, 246, 0.035) 45%,
+      rgba(37, 99, 235, 0.104),
+      rgba(37, 99, 235, 0.028) 45%,
       transparent 72%
     );
 
@@ -259,7 +259,7 @@ body::after {
   background:
     radial-gradient(
       circle,
-      rgba(34, 211, 238, 0.08),
+      rgba(8, 145, 178, 0.08),
       rgba(139, 92, 246, 0.025) 45%,
       transparent 72%
     );
@@ -282,12 +282,12 @@ body::after {
   background:
     linear-gradient(
       145deg,
-      rgba(13, 17, 25, 0.82),
-      rgba(6, 8, 13, 0.72)
+      rgba(255, 255, 255, 1),
+      rgba(255, 255, 255, 1)
     ) !important;
 
   border-color:
-    rgba(148, 163, 184, 0.085) !important;
+    rgba(100, 116, 139, 0.187) !important;
 
   backdrop-filter: blur(18px);
 
@@ -304,8 +304,8 @@ body::after {
 .skills-category,
 .contact-main-card {
   box-shadow:
-    0 30px 80px rgba(0, 0, 0, 0.22),
-    inset 0 1px 0 rgba(255, 255, 255, 0.015);
+    0 30px 80px rgba(15, 23, 42, 0.066),
+    inset 0 1px 0 rgba(15, 23, 42, 0.015);
 }
 
 
@@ -317,7 +317,7 @@ body::after {
 .skills-category:hover,
 .contact-card:hover {
   border-color:
-    rgba(34, 211, 238, 0.16) !important;
+    rgba(8, 145, 178, 0.16) !important;
 }
 
 
