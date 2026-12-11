@@ -14,7 +14,7 @@ import "./Contact.css";
 
 function Contact() {
   const linkedinUrl =
-    "https://www.linkedin.com/in/jean-developerjava/";
+    "https://www.linkedin.com/in/jean-analyticsbi/";
 
   const githubUrl =
     "https://github.com/jrodriguesdevj-wq";
